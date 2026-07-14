@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rajumorya8569.github.io/morya-travels/sitemap.xml
